@@ -1,0 +1,9 @@
+#!name = Apple 定位稳定规则
+#!desc = 屏蔽 Apple 定位相关域名，按需启用
+#!author = Dawa
+#!tag = Apple,定位,网络规则
+#!type = normal
+
+[Rule]
+DOMAIN,gs-loc.apple.com,REJECT
+DOMAIN,gs-loc-cn.apple.com,REJECT
