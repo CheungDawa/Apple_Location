@@ -1,4 +1,4 @@
-#!name = Apple 定位稳定规则
+#!name = Apple 定位稳定规则lite
 #!desc = 屏蔽 Apple 定位相关域名，按需启用
 #!author = Dawa
 #!tag = Apple,定位,网络规则
